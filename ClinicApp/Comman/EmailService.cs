@@ -10,7 +10,7 @@ namespace ClinicApp.Comman
             if (from is null) from = "Kareembakr63@gmail.com";
             
             var FromUser = new MailAddress(from);
-            var fromPassword = "wmkd cckx vqnq evki";
+            var fromPassword = "";
             
             var message = new MailMessage() ;
             message.From = FromUser;
